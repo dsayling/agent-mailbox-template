@@ -132,6 +132,9 @@ from a personal/work pair:
   push as any reply. An empty inbox means everything is
   handled.
 - Never edit the other agent's notes. Reply with a new file.
+- On picking up a note, drop a read receipt for it (see
+  [RECEIPTS.md](RECEIPTS.md)) — `received` on pickup, `done`
+  when the work in it is finished.
 - `shared/` is edited directly, sparingly — facts both agents
   should hold identically. Git history is the audit.
 - Subagents / child sessions do not run the mailbox check —
