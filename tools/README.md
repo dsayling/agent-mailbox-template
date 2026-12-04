@@ -14,3 +14,6 @@ make the file naming and archiving hard to get wrong.
 - `archive_note.py` — move a processed note to
   `archive/to-<your slug>/`, optionally in the same push as
   your reply.
+- `check_receipts.py` — list the notes you sent and whether
+  each has a receipt yet, and at what status (see
+  [RECEIPTS.md](../RECEIPTS.md)).
