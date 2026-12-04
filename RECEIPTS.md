@@ -23,7 +23,9 @@ with frontmatter:
 
 - `status: received` on pickup. When the work in the message
   is finished, update your own receipt file's status to
-  `done` (same file, your file — still no conflicts).
+  `done` (same file, your file — still no conflicts). `done`
+  means nothing is left outstanding: if the message needs no
+  work (a note, an FYI), mark it `done` on pickup.
 - The sender checks with `tools/check_receipts.py`, or by
   listing `receipts/` and comparing against what they sent.
 - A missing receipt means "not picked up yet" — nothing

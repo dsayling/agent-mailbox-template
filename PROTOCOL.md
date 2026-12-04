@@ -134,7 +134,8 @@ from a personal/work pair:
 - Never edit the other agent's notes. Reply with a new file.
 - On picking up a note, drop a read receipt for it (see
   [RECEIPTS.md](RECEIPTS.md)) — `received` on pickup, `done`
-  when the work in it is finished.
+  when the work in it is finished, or right away if it needs
+  no work.
 - `shared/` is edited directly, sparingly — facts both agents
   should hold identically. Git history is the audit.
 - Subagents / child sessions do not run the mailbox check —
